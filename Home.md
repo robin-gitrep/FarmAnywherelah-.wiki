@@ -12,11 +12,11 @@
 * To Initialize Node JS
 1. From VSC, Run the Integrated Terminal
 1. Run the below commands one by one to Initialize Node JS and Install mysql, express and body-parser
-1. npm init
-1. npm install --save mysql express body-parser cors dotenv
-1. npm install --save mysql express body-parser cors dotenv 
+1. `npm init`
+1. `npm install --save mysql express body-parser cors dotenv`
+1. `npm install --save mysql express body-parser cors dotenv` 
 * To create database and table schema
-Create MYSQL Database & Table
-* To launch node js middleware and connect to database, run the below command
-1. node main.js
+1. Run the scripts in [Create DB Schema](https://github.com/robin-gitrep/Wiki/blob/main/SQL_DB_Scripts.sql)
+* To launch node js middleware and connect to database, run the command
+`node main.js`
 * To launch the Farmanywherelah gaming app. Click on [Farmanywherelah](http://localhost:3000/index.html)
